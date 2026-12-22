@@ -1,0 +1,3 @@
+Sample video ideas
+1. AI agent on Telegram
+2. Voice cloning test
