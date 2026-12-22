@@ -26,7 +26,7 @@ I used **Hermes Desktop 1.0.8** on Windows with the free model (`nous/welcome`).
 1. Install **Hermes Desktop** from [hermesagent.com/desktop](https://hermesagent.com/desktop).
 2. In the first setup, choose your theme and click **Use free model**.
 3. To change the model: **Agents > Hermes > AI model**.
-4. To use OpenRouter: create a key on [openrouter.ai](https://openrouter.ai), then **Agents > Hermes > AI providers & keys > OpenRouter**.
+4. To use OpenRouter: create a key on [openrouter.ai](https://openrouter.ai), then **Agents > Hermes > AI providers & keys > Add key** and paste it in the **OpenRouter** box.
 
 ## Connect Telegram
 
